@@ -1,0 +1,12 @@
+import numpy as np
+a=np.array([1,2,3]); b=np.array([4,5,6])
+A=np.array([[1,2],[3,4]]); B=np.array([[2,0],[1,2]])
+dot=a@b
+cos=dot/(np.linalg.norm(a)*np.linalg.norm(b))
+W=np.array([[.2,.5],[.3,.1]]); x=np.array([1.,2.]); bias=np.array([.1,.2])
+print("Addition:",a+b)
+print("Dot product:",dot)
+print("Matrix product:\n",A@B)
+print("Transpose:\n",A.T)
+print("Cosine similarity:",round(cos,4))
+print("Dense output:",x@W+bias)
